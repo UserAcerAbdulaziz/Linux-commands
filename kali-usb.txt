@@ -1,0 +1,6 @@
+sudo apt update 
+sudo apt full-upgrade
+sudo apt install virtualbox && telegram-desktop && kali-linux-default && metasploit-framework && metasploit-framework && kali-tools-wireless && torbrowser-launcher && kali-tools-web -y
+sudo apt update && sudo apt install -y kali-wallpapers-all
+
+sudo reboot
